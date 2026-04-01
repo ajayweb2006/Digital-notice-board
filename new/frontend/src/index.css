@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #1a1a2e; /* Deep Indigo */
+  --primary-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  --secondary-color: #00d2ff; /* Neon Cyan */
+  --accent-color: #ff007f; /* Neon Magenta */
+  --text-white: #ffffff;
+  --bg-light: #f8fafc;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--primary-color);
+  background-image: var(--primary-gradient);
+  background-attachment: fixed;
+  color: #ffffff;
+  min-height: 100vh;
+}

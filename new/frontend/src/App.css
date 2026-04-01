@@ -1,0 +1,56 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+/* Force Desktop Mode */
+body {
+  overflow-x: auto; /* Enable horizontal scrolling for smaller screens */
+}
+
+#root {
+  min-width: 1024px; /* Set a fixed minimum width for desktop mode */
+  margin: 0 auto; /* Center the content horizontally */
+}
+
+/* Optional Styling for Desktop Mode */
+html {
+  overflow-x: scroll;
+  font-family: Arial, sans-serif;
+}
+
+/* Ensure Links and Interactions are Consistent */
+.App-link {
+  color: #61dafb;
+}
+
+/* Animation Keyframes */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
